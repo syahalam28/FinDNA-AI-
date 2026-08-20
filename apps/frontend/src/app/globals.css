@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* ==========================================================================
+     1. BRAND COLORS (CIMB CORPORATE IDENTITY)
+     ========================================================================== */
+  --color-cimb-red: #ED1B24;
+  --color-cimb-red-hover: #C4121A;
+  --color-cimb-red-active: #9E0E15;
+  --color-cimb-red-glow: rgba(237, 27, 36, 0.35);
+  --color-cimb-red-subtle: rgba(237, 27, 36, 0.12);
+
+  /* ==========================================================================
+     2. DARK LUXURY SURFACES & BACKGROUNDS (DEFAULT)
+     ========================================================================== */
+  --bg-primary: #0F172A;       /* Slate 900 - Core App Background */
+  --bg-surface: #1E293B;       /* Slate 800 - Elevated Containers & Sidebars */
+  --bg-card: #182234;          /* Custom Deep Slate - Cards & Modules */
+  --bg-card-hover: #223049;    /* Card Hover State */
+  --bg-accent: #334155;        /* Slate 700 - Dividers & Interactive Elements */
+  --bg-glass: rgba(24, 34, 52, 0.75); /* Glassmorphic Backdrop */
+  --bg-glass-border: rgba(255, 255, 255, 0.08);
+
+  /* ==========================================================================
+     3. TEXT & TYPOGRAPHIC HIERARCHY
+     ========================================================================== */
+  --text-primary: #F8FAFC;     /* Slate 50 - High Emphasis Headings & Key Data */
+  --text-secondary: #94A3B8;   /* Slate 400 - Subtitles & Label Text */
+  --text-tertiary: #64748B;    /* Slate 500 - Captions, Placeholders, Timestamps */
+  --text-inverse: #0F172A;     /* For bright badge/button text */
+  --text-brand: #ED1B24;       /* CIMB Highlight Text */
+
+  /* ==========================================================================
+     4. BORDERS, RADAR GRID & OUTLINES
+     ========================================================================== */
+  --border-subtle: #1E293B;
+  --border-default: #334155;
+  --border-focus: #ED1B24;
+  --border-radar-grid: rgba(148, 163, 184, 0.2);
+  --border-radar-axis: rgba(148, 163, 184, 0.4);
+
+  /* ==========================================================================
+     5. STATUS & SEMANTIC FEEDBACK
+     ========================================================================== */
+  --status-success: #10B981;   /* Emerald 500 */
+  --status-success-subtle: rgba(16, 185, 129, 0.15);
+  --status-warning: #F59E0B;   /* Amber 500 */
+  --status-warning-subtle: rgba(245, 158, 11, 0.15);
+  --status-danger: #EF4444;    /* Red 500 */
+  --status-danger-subtle: rgba(239, 68, 68, 0.15);
+  --status-info: #38BDF8;      /* Sky 400 */
+  --status-info-subtle: rgba(56, 189, 248, 0.15);
+
+  /* ==========================================================================
+     6. ARCHETYPE THEME COLOR SYSTEM
+     ========================================================================== */
+  --archetype-strategist: #F59E0B;
+  --archetype-strategist-glow: rgba(245, 158, 11, 0.3);
+  --archetype-strategist-subtle: rgba(245, 158, 11, 0.12);
+
+  --archetype-preserver: #3B82F6;
+  --archetype-preserver-glow: rgba(59, 130, 246, 0.3);
+  --archetype-preserver-subtle: rgba(59, 130, 246, 0.12);
+
+  --archetype-visionary: #10B981;
+  --archetype-visionary-glow: rgba(16, 185, 129, 0.3);
+  --archetype-visionary-subtle: rgba(16, 185, 129, 0.12);
+
+  --archetype-builder: #EC4899;
+  --archetype-builder-glow: rgba(236, 72, 153, 0.3);
+  --archetype-builder-subtle: rgba(236, 72, 153, 0.12);
+
+  --archetype-opportunist: #8B5CF6;
+  --archetype-opportunist-glow: rgba(139, 92, 246, 0.3);
+  --archetype-opportunist-subtle: rgba(139, 92, 246, 0.12);
+
+  --archetype-explorer: #06B6D4;
+  --archetype-explorer-glow: rgba(6, 182, 212, 0.3);
+  --archetype-explorer-subtle: rgba(6, 182, 212, 0.12);
+
+  /* Elevation & Shadows */
+  --shadow-card: 0 4px 20px -2px rgba(15, 23, 42, 0.6), 0 0 1px 1px rgba(255, 255, 255, 0.05);
+  --shadow-elevated: 0 12px 36px -4px rgba(0, 0, 0, 0.7), 0 0 1px 1px rgba(255, 255, 255, 0.1);
+  --shadow-cimb-glow: 0 0 24px -2px rgba(237, 27, 36, 0.4);
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-inter), sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Glassmorphic card utility */
+.card-glass {
+  background: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--bg-glass-border);
+  border-radius: 16px;
+}
+
+/* Radar pulse badge effect */
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(237, 27, 36, 0.6);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 10px rgba(237, 27, 36, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(237, 27, 36, 0);
+  }
+}
+
+.pulse-ring {
+  animation: pulse-ring 2.5s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}

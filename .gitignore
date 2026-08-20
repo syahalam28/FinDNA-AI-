@@ -1,0 +1,92 @@
+# ==============================================================================
+# Git Ignore Configuration for FinDNA AI Monorepo
+# ==============================================================================
+
+# Private Specification & Research Documents
+.agents/
+docs/
+media/
+docx_raw*
+docx_extracted*
+extracted_full_doc*
+extracted_raw_text*
+CIMB_Application_Design_template*
+*.docx
+*.doc
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+!.env.example
+
+# Agent Work & Internal Logs
+.agentwork/
+.system_generated/
+*.log
+
+# Node & Frontend Build Artifacts
+node_modules/
+.next/
+out/
+build/
+dist/
+.turbo/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Python & Backend Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.Python
+env/
+venv/
+.venv/
+ENV/
+.uv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Pytest, Static Analysis & Coverage
+.cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+.coverage.*
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Operating System & IDE Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
